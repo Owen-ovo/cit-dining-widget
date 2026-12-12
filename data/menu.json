@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T12:11:41+09:00",
+  "updated_at": "2026-12-12T20:47:05+09:00",
   "cafeterias": [
     {
       "id": "tsudanuma",
@@ -7,36 +7,36 @@
       "url": "https://www.cit-s.com/wp/wp-content/themes/cit/syokudo/t.pdf",
       "days": [
         {
-          "date": "2026-12-07",
+          "date": "2026-12-14",
           "note": null,
           "items": [
             {
               "category": "朝定食",
-              "name": "ハンバーグ &コロッケ",
+              "name": "ピリ辛そぼろ丼 サラダ",
               "price": 300,
               "note": null
             },
             {
               "category": "定食",
-              "name": "ザンギ定食",
+              "name": "たれカツ丼",
               "price": null,
               "note": null
             },
             {
               "category": "定食",
-              "name": "温玉のせ ビビンバ丼",
-              "price": 350,
+              "name": "四川風焼肉丼 水ギョーザ入り スープ",
+              "price": 400,
               "note": null
             },
             {
               "category": "定食",
-              "name": "ハンバーグ トマトソース",
+              "name": "ハンバーグ デミグラソース",
               "price": 300,
               "note": null
             },
             {
               "category": "日替りサラダ",
-              "name": "えびとポテトサラダ",
+              "name": "ツナとアボカド",
               "price": 150,
               "note": null
             },
@@ -48,110 +48,44 @@
             },
             {
               "category": "お弁当",
-              "name": "温玉のせビビンバ丼 ハンバーグ&コロッケ",
+              "name": "温玉ピリ辛そぼろ丼 焼肉&コロッケ",
               "price": 350,
               "note": null
-            }
-          ]
-        },
-        {
-          "date": "2026-12-08",
-          "note": null,
-          "items": [
-            {
-              "category": "朝定食",
-              "name": "とりの照焼き &コロッケ",
-              "price": 300,
-              "note": null
             },
             {
-              "category": "定食",
-              "name": "広島産カキフライ タルタルソース",
-              "price": null,
-              "note": null
-            },
-            {
-              "category": "定食",
-              "name": "チャーシュー玉子丼",
+              "category": "日替りラーメン",
+              "name": "パーコー麺 (醬油)",
               "price": 400,
               "note": null
             },
             {
-              "category": "定食",
-              "name": "生姜焼き丼",
-              "price": 300,
-              "note": null
-            },
-            {
-              "category": "日替りサラダ",
-              "name": "シーザーサラダ",
-              "price": 150,
-              "note": null
-            },
-            {
-              "category": "グルメカレー",
-              "name": "ハムステーキ",
+              "category": "ラーメン",
+              "name": "とんこつラーメン",
               "price": 350,
               "note": null
             },
             {
-              "category": "お弁当",
-              "name": "ロースカツ丼 とり照り&コロッケ",
-              "price": 350,
-              "note": null
-            }
-          ]
-        },
-        {
-          "date": "2026-12-09",
-          "note": null,
-          "items": [
-            {
-              "category": "朝定食",
-              "name": "とり天丼 サラダ",
-              "price": 300,
-              "note": null
-            },
-            {
-              "category": "定食",
-              "name": "ソースカツ丼",
+              "category": "同窓会企画",
+              "name": "名古屋",
               "price": null,
               "note": null
             },
             {
-              "category": "定食",
-              "name": "牛肉たっぷり ハヤシライス",
-              "price": 400,
+              "category": "ご当地メニュー",
+              "name": "インディアン スパゲティ",
+              "price": 300,
               "note": null
             },
             {
-              "category": "定食",
-              "name": "とり照焼き &コロッケ",
-              "price": 350,
-              "note": null
-            },
-            {
-              "category": "日替りサラダ",
-              "name": "とりムネとパプリカ",
-              "price": 150,
-              "note": null
-            },
-            {
-              "category": "グルメカレー",
-              "name": "焼肉カレー",
-              "price": 350,
-              "note": null
-            },
-            {
-              "category": "お弁当",
-              "name": "とり玉丼 焼肉&コロッケ",
-              "price": 350,
+              "category": "夕定食",
+              "name": "ソースチキンカツ丼",
+              "price": 300,
               "note": null
             }
           ]
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-15",
           "note": null,
           "items": [
             {
@@ -162,55 +96,7 @@
             },
             {
               "category": "定食",
-              "name": "根室エスカロップ",
-              "price": null,
-              "note": null
-            },
-            {
-              "category": "定食",
-              "name": "唐揚おろし丼",
-              "price": 350,
-              "note": null
-            },
-            {
-              "category": "定食",
-              "name": "ピリ辛そぼろの 温玉のっけごはん",
-              "price": 350,
-              "note": null
-            },
-            {
-              "category": "日替りサラダ",
-              "name": "ローストビーフ",
-              "price": 150,
-              "note": null
-            },
-            {
-              "category": "グルメカレー",
-              "name": "マヨたまカツ",
-              "price": 350,
-              "note": null
-            },
-            {
-              "category": "お弁当",
-              "name": "豚の照焼き丼 チキンカツ",
-              "price": 350,
-              "note": null
-            }
-          ]
-        },
-        {
-          "date": "2026-12-11",
-          "note": null,
-          "items": [
-            {
-              "category": "朝定食",
-              "name": "ソースチキンカツ丼 サラダ",
-              "price": 300,
-              "note": null
-            },
-            {
-              "category": "定食",
-              "name": "皿うどん",
+              "name": "タコライス",
               "price": null,
               "note": null
             },
@@ -222,8 +108,86 @@
             },
             {
               "category": "定食",
-              "name": "チキンカツ 粒マスタードソース",
+              "name": "メンチカツ",
+              "price": 300,
+              "note": null
+            },
+            {
+              "category": "日替りサラダ",
+              "name": "ローストビーフ",
+              "price": 150,
+              "note": null
+            },
+            {
+              "category": "グルメカレー",
+              "name": "焼肉カレー",
               "price": 350,
+              "note": null
+            },
+            {
+              "category": "お弁当",
+              "name": "豚の照焼き丼 ロースとんかつ",
+              "price": 350,
+              "note": null
+            },
+            {
+              "category": "日替りラーメン",
+              "name": "カルビラーメン (醬油)",
+              "price": 400,
+              "note": null
+            },
+            {
+              "category": "ラーメン",
+              "name": "塩ラーメン",
+              "price": 350,
+              "note": null
+            },
+            {
+              "category": "同窓会企画",
+              "name": "岩手県",
+              "price": null,
+              "note": null
+            },
+            {
+              "category": "ご当地メニュー",
+              "name": "サーモンときのこの しょう油クリーム",
+              "price": 300,
+              "note": null
+            },
+            {
+              "category": "夕定食",
+              "name": "二色丼",
+              "price": 300,
+              "note": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "note": null,
+          "items": [
+            {
+              "category": "朝定食",
+              "name": "ソースチキンカツ丼 サラダ",
+              "price": 300,
+              "note": null
+            },
+            {
+              "category": "定食",
+              "name": "ジンギスカン風 定食",
+              "price": null,
+              "note": null
+            },
+            {
+              "category": "定食",
+              "name": "唐揚ライス",
+              "price": 350,
+              "note": null
+            },
+            {
+              "category": "定食",
+              "name": "チーズ入り メンチカツ",
+              "price": 300,
               "note": null
             },
             {
@@ -234,19 +198,223 @@
             },
             {
               "category": "グルメカレー",
-              "name": "チョリソー",
+              "name": "ハムステーキ",
               "price": 350,
+              "note": null
+            },
+            {
+              "category": "お弁当",
+              "name": "温玉ネギチャーシュー丼 チキンカツ",
+              "price": 350,
+              "note": null
+            },
+            {
+              "category": "日替りラーメン",
+              "name": "味噌バター",
+              "price": 400,
+              "note": null
+            },
+            {
+              "category": "ラーメン",
+              "name": "とんこつラーメン",
+              "price": 350,
+              "note": null
+            },
+            {
+              "category": "同窓会企画",
+              "name": "群馬県",
+              "price": null,
+              "note": null
+            },
+            {
+              "category": "ご当地メニュー",
+              "name": "ジャンゴ風パスタ",
+              "price": 300,
+              "note": null
+            },
+            {
+              "category": "夕定食",
+              "name": "焼肉丼",
+              "price": 300,
               "note": null
             }
           ]
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-17",
+          "note": null,
+          "items": [
+            {
+              "category": "朝定食",
+              "name": "ハンバーグ &コロッケ",
+              "price": 300,
+              "note": null
+            },
+            {
+              "category": "定食",
+              "name": "とりの 山賊焼き",
+              "price": null,
+              "note": null
+            },
+            {
+              "category": "定食",
+              "name": "唐揚 トマトソース",
+              "price": 350,
+              "note": null
+            },
+            {
+              "category": "定食",
+              "name": "ホイコーロー丼",
+              "price": 300,
+              "note": null
+            },
+            {
+              "category": "日替りサラダ",
+              "name": "えびとポテトサラダ",
+              "price": 150,
+              "note": null
+            },
+            {
+              "category": "グルメカレー",
+              "name": "チョリソー",
+              "price": 350,
+              "note": null
+            },
+            {
+              "category": "お弁当",
+              "name": "豚竜田丼 ハンバーグ&コロッケ",
+              "price": 350,
+              "note": null
+            },
+            {
+              "category": "日替りラーメン",
+              "name": "豚竜田 (醬油)",
+              "price": 400,
+              "note": null
+            },
+            {
+              "category": "ラーメン",
+              "name": "味噌ラーメン",
+              "price": 350,
+              "note": null
+            },
+            {
+              "category": "同窓会企画",
+              "name": "群馬県",
+              "price": null,
+              "note": null
+            },
+            {
+              "category": "ご当地メニュー",
+              "name": "ベスビオ風パスタ",
+              "price": 300,
+              "note": null
+            },
+            {
+              "category": "夕定食",
+              "name": "親子丼",
+              "price": 300,
+              "note": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "note": null,
+          "items": [
+            {
+              "category": "朝定食",
+              "name": "とり天丼 サラダ",
+              "price": 300,
+              "note": null
+            },
+            {
+              "category": "定食",
+              "name": "ラフテー丼",
+              "price": null,
+              "note": null
+            },
+            {
+              "category": "定食",
+              "name": "唐揚おろし丼",
+              "price": 350,
+              "note": null
+            },
+            {
+              "category": "定食",
+              "name": "豚肉と厚揚の 四川風",
+              "price": 300,
+              "note": null
+            },
+            {
+              "category": "日替りサラダ",
+              "name": "シーザーサラダ",
+              "price": 150,
+              "note": null
+            },
+            {
+              "category": "グルメカレー",
+              "name": "ピザソースかつ",
+              "price": 350,
+              "note": null
+            },
+            {
+              "category": "お弁当",
+              "name": "とり玉丼 ヒレカツ&ポテトサラダ",
+              "price": 350,
+              "note": null
+            },
+            {
+              "category": "日替りラーメン",
+              "name": "とんこつパーコー",
+              "price": 400,
+              "note": null
+            },
+            {
+              "category": "ラーメン",
+              "name": "塩ラーメン",
+              "price": 350,
+              "note": null
+            },
+            {
+              "category": "同窓会企画",
+              "name": "千葉県",
+              "price": null,
+              "note": null
+            },
+            {
+              "category": "ご当地メニュー",
+              "name": "青じそと落花生の ジェノベーゼ風",
+              "price": 300,
+              "note": null
+            },
+            {
+              "category": "夕定食",
+              "name": "和風ハンバーグ",
+              "price": 300,
+              "note": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
           "note": null,
           "items": [
             {
               "category": "定食",
-              "name": "塩焼肉丼",
+              "name": "ピリ辛ソース",
+              "price": null,
+              "note": null
+            },
+            {
+              "category": "定食",
+              "name": "ビビンバ丼",
+              "price": 300,
+              "note": null
+            },
+            {
+              "category": "夕定食",
+              "name": "和風ハンバーグ",
               "price": 300,
               "note": null
             }
@@ -261,30 +429,66 @@
       "url": "https://www.cit-s.com/wp/wp-content/themes/cit/syokudo/s1.pdf",
       "days": [
         {
-          "date": "2026-12-07",
+          "date": "2026-12-14",
           "note": null,
           "items": [
             {
               "category": "朝定食",
-              "name": "塩豚カルビ丼",
+              "name": "レアオムレツ",
               "price": 300,
               "note": null
             },
             {
               "category": "",
-              "name": "イタリアン ハンバーグ & フライドポテト",
+              "name": "カキフライ",
               "price": 350,
               "note": null
             },
             {
               "category": "",
-              "name": "鶏天温玉丼",
+              "name": "温玉のせ 豚キムチ丼",
               "price": 350,
               "note": null
             },
             {
               "category": "グルメカレー",
-              "name": "塩豚カルビ",
+              "name": "カツカレー",
+              "price": null,
+              "note": null
+            },
+            {
+              "category": "麺",
+              "name": "正油ラーメン 味噌ラーメン",
+              "price": 350,
+              "note": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "note": null,
+          "items": [
+            {
+              "category": "朝定食",
+              "name": "肉シューマイ",
+              "price": 300,
+              "note": null
+            },
+            {
+              "category": "",
+              "name": "白身フライ 野菜あんかけ & シューマイ",
+              "price": 350,
+              "note": null
+            },
+            {
+              "category": "",
+              "name": "十勝風豚丼",
+              "price": 400,
+              "note": null
+            },
+            {
+              "category": "グルメカレー",
+              "name": "カリッと ホットチキン",
               "price": null,
               "note": null
             },
@@ -296,85 +500,43 @@
             },
             {
               "category": "麺",
-              "name": "正油ラーメン 味噌ラーメン",
-              "price": 350,
-              "note": null
-            }
-          ]
-        },
-        {
-          "date": "2026-12-08",
-          "note": null,
-          "items": [
-            {
-              "category": "朝定食",
-              "name": "ピーマン 肉詰めフライ",
-              "price": 300,
-              "note": null
-            },
-            {
-              "category": "",
-              "name": "ヒレカツ",
-              "price": 350,
-              "note": null
-            },
-            {
-              "category": "",
-              "name": "プルコギ丼",
-              "price": 400,
-              "note": null
-            },
-            {
-              "category": "グルメカレー",
-              "name": "ピーマン 肉詰めフライ",
-              "price": null,
-              "note": null
-            },
-            {
-              "category": "麺",
-              "name": "天ぷらうどん・そば カレーうどん・そば 全国ご当地グルメフェア <福岡県>",
-              "price": 300,
-              "note": null
-            },
-            {
-              "category": "麺",
-              "name": "高菜のせ 豚骨ラーメン",
+              "name": "味噌辛ラーメン",
               "price": 400,
               "note": null
             }
           ]
         },
         {
-          "date": "2026-12-09",
+          "date": "2026-12-16",
           "note": null,
           "items": [
             {
               "category": "朝定食",
-              "name": "メルルーサの煮付",
+              "name": "つくね & ナゲット",
               "price": 300,
               "note": null
             },
             {
               "category": "",
-              "name": "ザンギ定食",
+              "name": "生姜焼 オニオンソース & 牛肉コロッケ",
               "price": 350,
               "note": null
             },
             {
               "category": "",
-              "name": "チャーシュー入 チャーハン & 餃子のチリソース",
+              "name": "桐生 ソースカツ丼",
               "price": 350,
               "note": null
             },
             {
               "category": "グルメカレー",
-              "name": "チーズハンバーグ",
+              "name": "ナゲットカレー",
               "price": null,
               "note": null
             },
             {
               "category": "麺",
-              "name": "ちくわ天 うどん・そば",
+              "name": "けんちん うどん・そば",
               "price": 300,
               "note": null
             },
@@ -387,79 +549,67 @@
           ]
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-17",
           "note": null,
           "items": [
             {
               "category": "朝定食",
-              "name": "ビッグ肉団子",
+              "name": "スクランブルエッグ",
               "price": 300,
               "note": null
             },
             {
               "category": "",
-              "name": "和とんかつ & ポテトサラダ",
-              "price": 350,
+              "name": "さば塩焼 おろしポン酢 & 春巻",
+              "price": 400,
               "note": null
             },
             {
               "category": "",
-              "name": "シーフード ピラフ & チキンカツ",
+              "name": "唐揚丼",
               "price": 350,
               "note": null
             },
             {
               "category": "グルメカレー",
-              "name": "焼肉カレー",
+              "name": "オムカレー",
               "price": null,
               "note": null
             },
             {
               "category": "麺",
-              "name": "天ぷらうどん・そば カレーうどん・そば",
-              "price": 300,
-              "note": null
-            },
-            {
-              "category": "麺",
-              "name": "全国ご当地グルメフェア <愛知県>",
+              "name": "全国ご当地グルメフェア <長崎県>",
               "price": null,
               "note": null
             }
           ]
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-18",
           "note": null,
           "items": [
             {
               "category": "朝定食",
-              "name": "あじフライ",
+              "name": "ハムカツ",
               "price": 300,
               "note": null
             },
             {
               "category": "",
-              "name": "チキン南蛮",
+              "name": "鶏の山賊焼",
               "price": 350,
               "note": null
             },
             {
               "category": "",
-              "name": "韓国風そぼろ丼",
+              "name": "ピラフ & チーズハンバーグ",
               "price": 350,
               "note": null
             },
             {
               "category": "グルメカレー",
-              "name": "メンチカツ",
+              "name": "ハムカツカレー",
               "price": null,
-              "note": null
-            },
-            {
-              "category": "麺",
-              "name": "大きなきつね うどん・そば",
-              "price": 300,
               "note": null
             },
             {
@@ -471,37 +621,31 @@
           ]
         },
         {
-          "date": "2026-12-07",
+          "date": "2026-12-14",
           "note": null,
           "items": [
             {
               "category": "朝定食",
-              "name": "あじフライ",
+              "name": "ハムカツ",
               "price": 300,
               "note": null
             },
             {
               "category": "",
-              "name": "チキン南蛮",
+              "name": "鶏の山賊焼",
               "price": 350,
               "note": null
             },
             {
               "category": "",
-              "name": "韓国風そぼろ丼",
+              "name": "ピラフ & チーズハンバーグ",
               "price": 350,
               "note": null
             },
             {
               "category": "グルメカレー",
-              "name": "メンチカツ",
+              "name": "ハムカツカレー",
               "price": null,
-              "note": null
-            },
-            {
-              "category": "麺",
-              "name": "大きなきつね うどん・そば",
-              "price": 300,
               "note": null
             },
             {
@@ -513,7 +657,7 @@
           ]
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-19",
           "note": "10:30〜13:50 営業中",
           "items": []
         }
@@ -551,27 +695,27 @@
       "url": "https://www.cit-s.com/wp/wp-content/themes/cit/syokudo/s2.pdf",
       "days": [
         {
-          "date": "2026-12-07",
+          "date": "2026-12-14",
           "note": null,
           "items": []
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-15",
           "note": null,
           "items": []
         },
         {
-          "date": "2026-12-09",
+          "date": "2026-12-16",
           "note": null,
           "items": []
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-17",
           "note": null,
           "items": []
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-18",
           "note": null,
           "items": []
         }
