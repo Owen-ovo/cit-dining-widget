@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T20:47:05+09:00",
+  "updated_at": "2026-12-16T18:44:14+09:00",
   "cafeterias": [
     {
       "id": "tsudanuma",
@@ -378,13 +378,13 @@
             },
             {
               "category": "同窓会企画",
-              "name": "千葉県",
+              "name": "静岡県",
               "price": null,
               "note": null
             },
             {
               "category": "ご当地メニュー",
-              "name": "青じそと落花生の ジェノベーゼ風",
+              "name": "青じそとしらすの 和風パスタ",
               "price": 300,
               "note": null
             },
