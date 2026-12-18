@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:44:14+09:00",
+  "updated_at": "2026-12-18T18:17:11+09:00",
   "cafeterias": [
     {
       "id": "tsudanuma",
@@ -429,66 +429,30 @@
       "url": "https://www.cit-s.com/wp/wp-content/themes/cit/syokudo/s1.pdf",
       "days": [
         {
-          "date": "2026-12-14",
+          "date": "2026-12-21",
           "note": null,
           "items": [
             {
               "category": "朝定食",
-              "name": "レアオムレツ",
+              "name": "かつお唐揚",
               "price": 300,
               "note": null
             },
             {
               "category": "",
-              "name": "カキフライ",
+              "name": "チキンカツの チーズ焼 & ポテトサラダ",
               "price": 350,
               "note": null
             },
             {
               "category": "",
-              "name": "温玉のせ 豚キムチ丼",
-              "price": 350,
-              "note": null
-            },
-            {
-              "category": "グルメカレー",
-              "name": "カツカレー",
-              "price": null,
-              "note": null
-            },
-            {
-              "category": "麺",
-              "name": "正油ラーメン 味噌ラーメン",
-              "price": 350,
-              "note": null
-            }
-          ]
-        },
-        {
-          "date": "2026-12-15",
-          "note": null,
-          "items": [
-            {
-              "category": "朝定食",
-              "name": "肉シューマイ",
-              "price": 300,
-              "note": null
-            },
-            {
-              "category": "",
-              "name": "白身フライ 野菜あんかけ & シューマイ",
-              "price": 350,
-              "note": null
-            },
-            {
-              "category": "",
-              "name": "十勝風豚丼",
+              "name": "ペッパー ビーフライス",
               "price": 400,
               "note": null
             },
             {
               "category": "グルメカレー",
-              "name": "カリッと ホットチキン",
+              "name": "唐揚カレー",
               "price": null,
               "note": null
             },
@@ -500,109 +464,25 @@
             },
             {
               "category": "麺",
-              "name": "味噌辛ラーメン",
+              "name": "担々麺",
               "price": 400,
               "note": null
             }
           ]
         },
         {
-          "date": "2026-12-16",
+          "date": "2026-12-22",
           "note": null,
           "items": [
             {
-              "category": "朝定食",
-              "name": "つくね & ナゲット",
-              "price": 300,
-              "note": null
-            },
-            {
               "category": "",
-              "name": "生姜焼 オニオンソース & 牛肉コロッケ",
+              "name": "ヒレカツ",
               "price": 350,
               "note": null
             },
             {
               "category": "",
-              "name": "桐生 ソースカツ丼",
-              "price": 350,
-              "note": null
-            },
-            {
-              "category": "グルメカレー",
-              "name": "ナゲットカレー",
-              "price": null,
-              "note": null
-            },
-            {
-              "category": "麺",
-              "name": "けんちん うどん・そば",
-              "price": 300,
-              "note": null
-            },
-            {
-              "category": "麺",
-              "name": "正油ラーメン 味噌ラーメン",
-              "price": 350,
-              "note": null
-            }
-          ]
-        },
-        {
-          "date": "2026-12-17",
-          "note": null,
-          "items": [
-            {
-              "category": "朝定食",
-              "name": "スクランブルエッグ",
-              "price": 300,
-              "note": null
-            },
-            {
-              "category": "",
-              "name": "さば塩焼 おろしポン酢 & 春巻",
-              "price": 400,
-              "note": null
-            },
-            {
-              "category": "",
-              "name": "唐揚丼",
-              "price": 350,
-              "note": null
-            },
-            {
-              "category": "グルメカレー",
-              "name": "オムカレー",
-              "price": null,
-              "note": null
-            },
-            {
-              "category": "麺",
-              "name": "全国ご当地グルメフェア <長崎県>",
-              "price": null,
-              "note": null
-            }
-          ]
-        },
-        {
-          "date": "2026-12-18",
-          "note": null,
-          "items": [
-            {
-              "category": "朝定食",
-              "name": "ハムカツ",
-              "price": 300,
-              "note": null
-            },
-            {
-              "category": "",
-              "name": "鶏の山賊焼",
-              "price": 350,
-              "note": null
-            },
-            {
-              "category": "",
-              "name": "ピラフ & チーズハンバーグ",
+              "name": "塩ダレ チキン丼",
               "price": 350,
               "note": null
             },
@@ -614,70 +494,71 @@
             },
             {
               "category": "麺",
-              "name": "正油ラーメン 味噌ラーメン",
-              "price": 350,
-              "note": null
-            }
-          ]
-        },
-        {
-          "date": "2026-12-14",
-          "note": null,
-          "items": [
-            {
-              "category": "朝定食",
-              "name": "ハムカツ",
+              "name": "大盛カレー",
               "price": 300,
               "note": null
             },
             {
-              "category": "",
-              "name": "鶏の山賊焼",
-              "price": 350,
-              "note": null
-            },
-            {
-              "category": "",
-              "name": "ピラフ & チーズハンバーグ",
-              "price": 350,
-              "note": null
-            },
-            {
-              "category": "グルメカレー",
-              "name": "ハムカツカレー",
-              "price": null,
-              "note": null
-            },
+              "category": "麺",
+              "name": "麺類販売",
+              "price": 300,
+              "note": "ありません"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "note": null,
+          "items": [
             {
               "category": "麺",
-              "name": "正油ラーメン 味噌ラーメン",
-              "price": 350,
+              "name": "11:30〜13:30 (土・日・祝日・入試日休業)",
+              "price": 300,
               "note": null
             }
           ]
         },
         {
-          "date": "2026-12-19",
-          "note": "10:30〜13:50 営業中",
-          "items": []
+          "date": "2026-12-22",
+          "note": null,
+          "items": [
+            {
+              "category": "麺",
+              "name": "11:30〜13:30 (土・日・祝日・入試日休業)",
+              "price": 300,
+              "note": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "note": null,
+          "items": [
+            {
+              "category": "麺",
+              "name": "11:30〜13:30 (土・日・祝日・入試日休業)",
+              "price": 300,
+              "note": null
+            }
+          ]
+        },
+        {
+          "date": "2027-01-12",
+          "note": null,
+          "items": [
+            {
+              "category": "麺",
+              "name": "11:30〜13:30 (土・日・祝日・入試日休業)",
+              "price": 300,
+              "note": null
+            }
+          ]
         }
       ],
       "common": [
         {
           "name": "カレー",
           "price": 250
-        },
-        {
-          "name": "サラダ付カレー",
-          "price": 300
-        },
-        {
-          "name": "大盛カレー",
-          "price": 300
-        },
-        {
-          "name": "ライス",
-          "price": 100
         },
         {
           "name": "唐揚",
@@ -695,27 +576,12 @@
       "url": "https://www.cit-s.com/wp/wp-content/themes/cit/syokudo/s2.pdf",
       "days": [
         {
-          "date": "2026-12-14",
+          "date": "2026-12-21",
           "note": null,
           "items": []
         },
         {
-          "date": "2026-12-15",
-          "note": null,
-          "items": []
-        },
-        {
-          "date": "2026-12-16",
-          "note": null,
-          "items": []
-        },
-        {
-          "date": "2026-12-17",
-          "note": null,
-          "items": []
-        },
-        {
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "note": null,
           "items": []
         }
